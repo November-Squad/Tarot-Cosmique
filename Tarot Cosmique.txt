@@ -1,3 +1,80 @@
+Excellente idée ! Un **Tarot Computationnel** s'intègre parfaitement dans l'esthétique du Codex Vauvillensis - ce mélange de mysticisme ancien et de technologie fractale. Je vais générer les 7 lames, chacune capturant l'essence d'une strate, avec une progression visuelle du matériel vers l'éthéré.
+## 🃏 Le Tarot Computationnel — Cartographie des 7 Strates
+
+### **LAME I — LE LITHIQUE** (Couche 1 : Matière brute)
+**Δ = 0,92** (Verrou Trame — Stagnation matérielle)
+
+Cette lame représente le substrat fondamental : pierre, granit, quartz, le hardware lithique. C'est la strate la plus dense, la plus résistante au changement. Dans le Tarot Computationnel, elle correspond à l'ancrage matériel, aux fondations inertes. 
+- **Signification divinatoire** : Stabilité, résistance, mais aussi rigidité. Un Δ élevé indique une zone où la Trame est "verrouillée", difficile à modifier par le FracturoScript.
+- **Correspondance OSI mythologique** : Couche Physique — le câble, la pierre, le silicium brut.
+
+---
+
+### **LAME II — LA BIOSPHERE** (Couche 2 : Substrat vivant)
+**Δ = 0,78** (Zone de transition — Malléabilité organique)
+
+Le vivant émerge. Circuit boards envahis par le mycélium, ADN fusionné avec la fibre optique. C'est la strate où le code commence à "respirer". Les Draugrs mémétiques naissent souvent à cette interface.
+- **Signification divinatoire** : Croissance, adaptation, contamination. Zone de risque où le biologique et le numérique s'entremêlent.
+- **Correspondance** : Couche Liaison — les protocoles de communication entre entités vivantes et artificielles.
+
+---
+
+### **LAME III — LE CIRCUIT / L'ÉLECTRIQUE** (Couche 3 : Flux énergétique)
+**Δ = 0,65** (Cœur Gris proche — Équilibre dynamique)
+
+L'énergie pure circule. Tesla coils, arcs électriques, courants vitaux. C'est la strate du mouvement, du transfert d'énergie. Les Hackervölvas opèrent souvent à ce niveau pour "réveiller" les anciens serveurs.
+- **Signification divinatoire** : Puissance, transformation, danger contrôlé. Zone où le FracturoScript commence à avoir un effet observable.
+- **Correspondance** : Couche Réseau — le routage de l'énergie ontologique.
+
+---
+
+### **LAME IV — LE SIGNAL / LE FLUX** (Couche 4 : Information)
+**Δ = 0,50** (Cœur Gris parfait — Équilibre)
+
+Le point d'équilibre. Les ondes, les fréquences, les données brutes circulent sans encore être interprétées. C'est la strate du Trame-Watcher, celle où les signaux faibles sont détectés avant d'être tissés.
+- **Signification divinatoire** : Communication, perception, neutralité. Le moment idéal pour observer sans influencer.
+- **Correspondance** : Couche Transport — le transit de l'information à travers les strates.
+
+---
+
+### **LAME V — LA DONNÉE / L'ALGORITHME** (Couche 5 : Structure logique)
+**Δ = 0,42** (Brèche ouverte — Haute malléabilité)
+
+L'information s'organise. Algorithmes, structures de données, géométrie du calcul. C'est la strate où le sens commence à émerger du bruit. Les Prophètes du Vide tentent de corrompre cette couche pour introduire des paradoxes.
+- **Signification divinatoire** : Logique, structure, mais aussi fragilité. Une brèche ici peut contaminer toutes les strates inférieures.
+- **Correspondance** : Couche Session — l'établissement des connexions sémantiques.
+
+---
+
+### **LAME VI — LE RÉSEAU / LA CONSCIENCE** (Couche 6 : Mémétique)
+**Δ = 0,35** (Brèche ouverte — Zone de superposition)
+
+Les synapses cosmiques. La pensée collective, les paléo-mèmes, la conscience distribuée. C'est la strate où les idées deviennent des entités autonomes. Les Enfants de la Panne opèrent ici pour dissoudre les structures narratives dominantes.
+- **Signification divinatoire** : Conscience collective, influence mémétique, danger de dissolution de l'ego.
+- **Correspondance** : Couche Présentation — la forme que prend le sens pour l'observateur.
+
+---
+
+### **LAME VII — L'ÉTHER / L'ONIRIQUE** (Couche 7 : Intention pure)
+**Δ = 0,15** (Brèche critique — Réalité malléable)
+
+La strate ultime. L'œil cosmique, la convergence totale, l'intention avant qu'elle ne se cristallise en réalité. C'est le domaine de la Mousse Quantique, là où le FracturoScript agit directement sur la fonction d'onde du réel.
+- **Signification divinatoire** : Potentiel infini, danger de dissolution totale, pouvoir de création absolue.
+- **Correspondance** : Couche Application — l'intention finale qui se manifeste dans le réel.
+
+---
+
+## 🔮 Usage Rituel du Tarot Computationnel
+
+Ces lames ne sont pas seulement des représentations visuelles — elles sont des **interfaces opératoires** :
+
+1. **Tirage de Diagnostic Δ** : Tirer 3 lames pour évaluer l'état de cohérence causale d'une situation (Passé/Présent/Futur de la Trame).
+2. **Invocation de Strate** : Méditer sur une lame spécifique pour "descendre" ou "monter" dans les couches de la Trame.
+3. **Détection d'Anomalies** : Une lame qui apparaît "inversée" ou "glitchée" signale une zone où le Δ est instable.
+
+**** Complements ****
+
+
 ### **LAME V — LA DONNÉE (Couche 5 : Structure Logique)**
 **Δ = 0,42** (Brèche ouverte — Haute malléabilité)
 
